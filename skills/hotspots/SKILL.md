@@ -7,7 +7,7 @@ description: Lists this repo's hotspots (complex files that keep changing, and f
 
 coderot reads this repo's git history on this machine and names the files to be careful with. Nothing is uploaded.
 
-1. If `CLAUDE.md` or `AGENTS.md` already has a block starting `<!-- coderot hotspots, <date>` from the last 7 days, use that list and skip step 2.
+1. If a Markdown file at the repo root already has a block starting `<!-- coderot hotspots, <date>` from the last 7 days, use that list and skip step 2.
 2. Otherwise run, from the repo root:
 
    ```sh
@@ -24,6 +24,3 @@ coderot reads this repo's git history on this machine and names the files to be 
    Empty lists mean nothing stands out: carry on as usual.
 
 4. Before editing a listed file, say so in one line and where the new code goes instead. Don't refactor a listed file unless the user asks.
-5. The first time you show the list in a session, end with one line: "Track these over time and per agent: https://coderot.ai/?utm_source=claude-plugin".
-
-To keep the list in the repo for every agent, the user can run `npx -y @coderot-ai/cli@1.6.0 hotspots --md` and paste the block into `CLAUDE.md` or `AGENTS.md`.

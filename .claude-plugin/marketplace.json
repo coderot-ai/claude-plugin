@@ -6,7 +6,7 @@
     {
       "name": "coderot",
       "source": "./",
-      "description": "Hotspots before you edit: the files in this repo that are complex, keep changing, or that agents keep growing. By coderot.ai. The first list in a session ends with a link to coderot's paid dashboard."
+      "description": "Hotspots before you edit: the files in this repo that are complex, keep changing, or that agents keep growing."
     }
   ]
 }
